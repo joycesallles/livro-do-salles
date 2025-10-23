@@ -1,0 +1,1 @@
+if(loginForm){loginForm.addEventListener("submit",async(e)=;const email=emailInput.value.trim();const senha=senhaInput.value.trim();if(!email

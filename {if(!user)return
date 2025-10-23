@@ -1,0 +1,1 @@
+onAuthStateChanged(auth,async(user)=;if(user.email.toLowerCase()===ADMIN_EMAIL.toLowerCase())return;const docRef=doc(db,"clientes",user.uid);const docSnap=await getDoc(docRef);const status=docSnap.exists()?String(docSnap.data().status_pagamento

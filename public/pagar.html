@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso Exclusivo Vitalício - Livro do Salles</title>
+    <style>
+        :root {
+            --cor-principal: #3498db; /* Azul profissional */
+            --cor-sucesso: #2ecc71; /* Verde de confirmação */
+            --cor-fundo: #f4f6f8; /* Cinza claro suave */
+            --cor-texto: #2c3e50; /* Cinza escuro */
+            --cor-botao: #e74c3c; /* Vermelho atraente para o botão de venda */
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: var(--cor-fundo);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--cor-texto);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+        }
+        h1 {
+            color: var(--cor-principal);
+            font-size: 28px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--cor-principal);
+            padding-bottom: 10px;
+        }
+        .icon-lock {
+            font-size: 50px;
+            color: var(--cor-botao);
+            margin-bottom: 20px;
+        }
+        .vitalicio {
+            background: var(--cor-sucesso);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        /* O estilo do botão é removido para evitar conflito e deixar o MP renderizar */
+        .logout {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .logout a {
+            color: var(--cor-principal);
+            text-decoration: none;
+        }
+        .logout a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon-lock">🔒</div>
+        
+        <h1>Acesso Bloqueado</h1>
+        
+        <div class="vitalicio">Conteúdo Vitalício - Pagamento Único</div>
+        
+        <p>Seu acesso ao conteúdo exclusivo do **"RESTAURANDO VIDAS COM SALLES JR"** está aguardando a confirmação do pagamento.</p>
+        
+        <a href="https://mpago.la/2zJLVHa" title="Pagar com Mercado Pago" target="_blank" style="
+            display: block;
+            width: 90%;
+            padding: 15px;
+            margin: 0 auto 20px auto;
+            background: #009ee3; /* Azul do Mercado Pago */
+            color: white;
+            text-decoration: none;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        ">Pagar com Mercado Pago</a>
+        
+        <p style="font-size: 14px; color: gray;">Após a confirmação, o acesso será liberado automaticamente. Você não precisará pagar novamente.</p>
+
+        <div class="logout">
+            <a href="#" onclick="event.preventDefault(); window.location.href='index.html';">Voltar para a página de Login</a>
+        </div>
+    </div>
+</body>
+</html>

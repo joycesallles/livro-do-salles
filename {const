@@ -1,0 +1,1 @@
+window.addEventListener("load",()= user=auth.currentUser;if(!user){window.location.href="https://mpago.la/2zJLVHa";}});

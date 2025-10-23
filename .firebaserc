@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "livro-do-salles",
+    "livro-do -salles": "livro-do-salles",
+    "livro-do-salles": "livro-do-salles"
+  },
+  "targets": {},
+  "etags": {}
+}

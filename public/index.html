@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bem-vindo ao Livro do Salles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Bem-vindo ao Livro do Salles!</h1>
+
+    <form id="loginForm">
+      <input id="email" type="email" placeholder="Seu e-mail" required />
+      <div class="senha-wrapper">
+        <input id="senha" type="password" placeholder="Sua senha" required />
+        <button id="togglePassword" type="button">👁️</button>
+      </div>
+
+      <p id="mensagem"></p>
+
+      <div id="action-buttons">
+        <button id="confirm-button" type="submit">Confirmar</button>
+        <button id="register-button" type="button">Cadastrar</button>
+        <button id="recuperarSenhaButton" type="button">Esqueceu a senha?</button>
+      </div>
+    </form>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
